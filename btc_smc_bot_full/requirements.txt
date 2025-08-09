@@ -1,0 +1,7 @@
+flask
+python-telegram-bot==22.3
+ccxt
+openai
+numpy
+pandas
+ta
